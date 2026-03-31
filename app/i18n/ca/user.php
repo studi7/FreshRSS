@@ -13,12 +13,12 @@
 return array(
 	'email' => array(
 		'feedback' => array(
-			'invalid' => 'This email address is invalid.',
-			'required' => 'An email address is required.',
+			'invalid' => 'Aquesta adreça electrònica no és vàlida.',
+			'required' => 'Es requereix una adreça de correu electrònic.',
 		),
 		'validation' => array(
-			'change_email' => 'You can change your email address <a href="%s">on the profile page</a>.',
-			'email_sent_to' => 'We sent you an email at <strong>%s</strong>. Please follow its instructions to validate your address.',
+			'change_email' => 'Podeu canviar la vostra adreça de correu electrònic<a href="%s">a la pàgina de perfil</a>.',
+			'email_sent_to' => 'T´hem enviat un correu electrònic a <strong>%s</strong>. Seguiu les seves instruccions per validar la vostra adreça.',
 			'feedback' => array(
 				'email_failed' => 'We couldn’t send you an email because of a server configuration error.',
 				'email_sent' => 'An email has been sent to your address.',
